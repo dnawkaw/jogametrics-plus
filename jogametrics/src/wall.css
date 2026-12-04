@@ -1,0 +1,93 @@
+/* news wall (27-wall.js) */
+.wl-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
+.wl-main,.wl-side{min-width:0}
+.wl-main>*{margin-bottom:10px}
+#wlfeed,#wldigest{min-width:0}
+#wlfeed>*{margin-bottom:10px}
+.wl-card,.wl-compose,.wl-digest{padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.wl-card.is-new{border-left:2px solid var(--accent)}
+.wl-new{color:var(--accent);font-weight:700}
+.wl-h{display:flex;gap:10px;align-items:flex-start;min-width:0}
+.wl-who{flex:1;min-width:0;line-height:1.5}
+.wl-av{width:40px;height:40px;flex:none;display:inline-flex;align-items:center;justify-content:center;background:var(--surface-2);border:1px solid var(--line);border-radius:50%;overflow:hidden}
+.wl-h>.pr-av,.wl-c>.pr-av{flex:none}
+.wl-small{font-size:11.5px}
+.wl-title{font-size:15px;margin:8px 0 4px;line-height:1.35}
+.wl-title a{color:var(--ink);text-decoration:none}
+.wl-title a:hover{color:var(--accent)}
+.wl-pre{white-space:pre-wrap;margin:8px 0;line-height:1.5}
+.wl-lead{margin:4px 0 8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.wl-lead.full{display:block}
+.wl-tag{color:var(--accent);text-decoration:none}
+.wl-tag:hover{text-decoration:underline}
+.wl-img{display:block;width:100%;max-height:280px;object-fit:cover;border-radius:2px;margin:6px 0}
+.wl-chips{margin:6px 0}
+.wl-links{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;margin:4px 0}
+.wl-links a{color:var(--accent)}
+.wl-att{display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--surface-2);border-radius:2px;padding:8px 10px;margin:6px 0;text-decoration:none;color:var(--ink);min-width:0;flex:1}
+a.wl-att:hover{border-color:var(--accent)}
+.wl-att-t{display:flex;flex-direction:column;min-width:0}
+.wl-att-t em{font-style:normal;font-size:11px;color:var(--ink-3)}
+.wl-quote{border-left:2px solid var(--line-2);background:var(--surface-2);padding:8px 10px;margin:8px 0;min-width:0}
+.wl-quote p{margin:4px 0}
+.wl-quote-h{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;margin-bottom:4px}
+.wl-quote-t{display:block;font-weight:600;color:var(--ink);text-decoration:none;margin-bottom:4px}
+.wl-poll{margin:8px 0}
+.wl-poll .poll{font:inherit;color:var(--ink);border-radius:2px}
+.wl-poll button.poll{cursor:pointer}
+.wl-poll button.poll:hover{border-color:var(--accent)}
+.wl-acts,.wl-picker,.wl-menu,.wl-c-a{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.wl-acts{border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
+.wl-picker,.wl-sum{margin-top:6px}
+.wl-sum{display:flex;gap:10px;flex-wrap:wrap;font-size:12px}
+.wl-menu{justify-content:flex-end;margin-top:6px}
+.wl-act{background:none;border:1px solid transparent;border-radius:2px;color:var(--ink-2);font:600 12px inherit;font-family:inherit;padding:5px 8px;cursor:pointer;min-height:28px}
+.wl-act:hover{background:var(--surface-2);border-color:var(--line);color:var(--ink)}
+.wl-act.on{color:var(--accent);background:var(--accent-soft)}
+.wl-act.danger{color:var(--neg)}
+.wl-picker .wl-act{border-color:var(--line);font-size:15px}
+.wl-more{flex:none;font-size:16px}
+.wl-comments{border-top:1px solid var(--line);margin-top:8px;padding-top:4px}
+.wl-c{display:flex;gap:8px;padding:8px 0;font-size:13px;min-width:0}
+.wl-c-b{flex:1;min-width:0}
+.wl-c .wl-pre{margin:3px 0}
+.wl-c-a .wl-act{padding:2px 6px;font-size:11.5px;min-height:24px}
+.wl-kids{margin-left:26px;border-left:1px solid var(--line);padding-left:10px}
+.wl-cform{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.wl-cform .btns{margin:0;align-items:center}
+.wl-compose textarea,.wl-cform textarea,.wl-modal-t,.wl-panel input,.wl-panel select,.wl-search,.wl-bar select{font:13.5px inherit;font-family:inherit;color:var(--ink);background:var(--surface-2);border:1px solid var(--line-2);border-radius:2px;padding:8px 10px;max-width:100%;min-width:0}
+.wl-compose textarea{flex:1;width:100%;resize:vertical}
+.wl-cform textarea,.wl-modal-t{width:100%;box-sizing:border-box;resize:vertical}
+.wl-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 4px}
+.wl-count{margin-left:auto;font-size:11px}
+.wl-chosen{display:flex;gap:6px;align-items:center}
+.wl-panel{border:1px solid var(--line);padding:8px 10px;margin-top:8px;border-radius:2px}
+.wl-panel .jm-filters{margin:0 0 8px}
+.wl-panel .jm-filters input{flex:1}
+.wl-opts{display:flex;flex-direction:column;gap:2px;max-height:240px;overflow:auto}
+.wl-opt{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;text-align:left;background:none;border:1px solid transparent;color:var(--ink);font:inherit;padding:6px 8px;cursor:pointer;border-radius:2px}
+.wl-opt:hover{background:var(--surface-2);border-color:var(--line)}
+.wl-pollrow{display:flex;gap:6px;margin:6px 0}
+.wl-pollrow input{flex:1}
+.wl-digest ol{margin:8px 0;padding-left:20px}
+.wl-digest li{margin-bottom:6px}
+.wl-digest li a{color:var(--ink);font-weight:600;text-decoration:none;display:block}
+.wl-digest li a:hover{color:var(--accent)}
+.wl-search{flex:1;min-width:180px}
+.wl-sports button.chip{cursor:pointer;font-family:inherit}
+.wl-demo{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--ink-2)}
+.wl-block{display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+.wl-pillrow{position:sticky;top:8px;z-index:20;display:flex;justify-content:center;pointer-events:none}
+.wl-pillrow:empty{display:none}
+.wl-pill{pointer-events:auto;margin-bottom:8px}
+.wl-fresh{font-size:12px;color:var(--accent);text-align:center;border-bottom:1px solid var(--line);padding-bottom:6px}
+.wl-morerow{justify-content:center}
+.wl-pagehead{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.wl-pagehead h2{margin:0;flex:1;min-width:0;overflow-wrap:anywhere}
+.wl-row{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:6px 0;border-top:1px solid var(--line)}
+.wl-row:first-child{border-top:0}
+.wl-row-t{display:flex;gap:6px;align-items:center;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wl-row .btn{flex:none}
+.wl-side .chip{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:900px){.wl-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.wl-card,.wl-compose,.wl-digest{padding:10px}.wl-kids{margin-left:8px;padding-left:8px}.wl-act{padding:5px 6px}.wl-compose .wl-h>.pr-av{display:none}}

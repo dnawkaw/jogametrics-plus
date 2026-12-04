@@ -1,0 +1,45 @@
+/* shared styles of the extension sections (22-hub.js) */
+.jm-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:14px 0 4px;flex-wrap:wrap}
+.jm-head h1{font-size:22px;margin:0}
+.jm-acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.jm-card{margin-bottom:12px;min-width:0}
+.jm-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:12px;margin-bottom:12px}
+.jm-grid2>.jm-card{margin-bottom:0}
+.jm-tabs a{padding:9px 13px;font-weight:600;font-size:13px;color:var(--ink-2);border-bottom:2px solid transparent;white-space:nowrap;text-decoration:none}
+.jm-tabs a:hover{color:var(--ink)}
+.jm-tabs a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.jm-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.jm-filters input,.jm-filters select{max-width:100%}
+.jm-bars{display:flex;flex-direction:column;gap:7px}
+.jm-bar{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:10px;align-items:center;font-size:12.5px}
+.jm-bar-l{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jm-bar-l em{font-style:normal;color:var(--ink-3);font-size:11px;margin-left:6px}
+.jm-bar-t{height:8px;background:var(--sunk);display:block}
+.jm-bar-t i{display:block;height:100%}
+.jm-chart svg{width:100%;height:auto;display:block}
+.jm-grid{stroke:var(--line);stroke-width:1}
+.jm-ax{fill:var(--ink-3);font:11px 'JetBrains Mono',monospace}
+.jm-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;margin-top:6px;color:var(--ink-2)}
+.jm-legend span{display:flex;align-items:center;gap:6px}
+.jm-legend i{width:9px;height:9px;display:inline-block}
+.jm-legend em{font-style:normal;color:var(--ink-3)}
+.jm-legend.col{flex-direction:column;gap:6px}
+.jm-donut{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.jm-donut svg{width:140px;height:140px}
+.jm-donut-t{fill:var(--ink);font:600 15px 'JetBrains Mono',monospace}
+.jm-heat{border-collapse:collapse;font:12px 'JetBrains Mono',monospace;width:100%}
+.jm-heat th,.jm-heat td{border:1px solid var(--line);padding:5px 7px;text-align:center;font-weight:500}
+.jm-th{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-transform:inherit}
+.jm-th.on{color:var(--accent)}
+.jm-tbl tr{cursor:default}
+.jm-more{margin:10px}
+.jm-bell{position:relative;display:inline-flex;align-items:center;justify-content:center}
+.jm-bell svg{width:18px;height:18px}
+.jm-badge{position:absolute;top:-4px;right:-4px;min-width:16px;height:16px;padding:0 4px;border-radius:8px;background:var(--live);color:#fff;font:700 10px/16px 'JetBrains Mono',monospace;text-align:center}
+.jm-badge[hidden]{display:none}
+/* phone: the extra bell must not push the header buttons into an uneven second row */
+@media (max-width:480px){header .hdr-acts{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px}header .hdr-acts .icon-btn{width:34px;height:34px;flex:none;margin:0}header .hdr-acts select{max-width:92px}}
+/* section tabs are <nav> links: undo the old navigation-pill look (filled background on the active item) */
+nav.jm-tabs a,nav.jm-tabs a:hover,nav.jm-tabs a.on{background:none;border-radius:0}
+nav.jm-tabs a.on{color:var(--accent)}
+nav.chips a.chip.on{background:var(--accent-soft);color:var(--accent)}
